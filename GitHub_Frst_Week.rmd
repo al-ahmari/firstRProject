@@ -1,0 +1,17 @@
+---
+title: "GitHub_First_Week"
+author: "Abdullah Alahmari"
+date: "2025-09-25"
+output: html_document
+---
+
+## Wave Plot
+```{r}
+x <- seq(from=0, to=20, by=0.01)
+y <- sin(x)
+sin_df=data.frame(x,y)
+
+plot(sin_df)
+```
+
+### $$Sin(x)^2 + Cos(x)^2 =1 $$
